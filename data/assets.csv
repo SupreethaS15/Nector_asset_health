@@ -1,0 +1,10 @@
+asset_id,asset_type,location,make,model,install_date,capacity
+CH-01,chiller,Block A plant room,MakeA,WC-350,2019-03-12,350 TR
+CH-02,chiller,Block B plant room,MakeA,WC-350,2021-07-05,350 TR
+CH-03,chiller,Block C plant room,MakeB,CX-350,2017-11-20,350 TR
+PU-01,pump,Block A basement,MakeC,CP-120,2020-01-15,120 m3/h
+PU-02,pump,Block B basement,MakeC,CP-120,2022-06-30,120 m3/h
+PU-03,pump,Block C basement,MakeD,NK-120,2018-09-08,120 m3/h
+AH-01,ahu,Block A terrace,MakeE,AH-20K,2019-08-22,20000 m3/h
+AH-02,ahu,Block B floor 2,MakeE,AH-20K,2023-02-10,20000 m3/h
+AH-03,ahu,Block C floor 4,MakeF,TF-20K,2016-05-17,20000 m3/h

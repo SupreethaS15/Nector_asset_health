@@ -1,0 +1,234 @@
+{
+  "trained_at": "2026-12-16T15:18:09.593723+00:00",
+  "split_strategy": "asset_holdout (01, 02 -> train; 03 -> test)",
+  "asset_types": {
+    "chiller": {
+      "holdout_asset": "CH-03",
+      "train_rows": 9900,
+      "test_rows": 4950,
+      "failure_within_7d": {
+        "selected": "hist_gradient_boosting",
+        "metrics": {
+          "accuracy": 0.9871,
+          "f1": 0.9373,
+          "roc_auc": 0.9986
+        },
+        "candidates": {
+          "random_forest": {
+            "accuracy": 0.9875,
+            "f1": 0.9408,
+            "roc_auc": 0.9982
+          },
+          "hist_gradient_boosting": {
+            "accuracy": 0.9871,
+            "f1": 0.9373,
+            "roc_auc": 0.9986
+          }
+        }
+      },
+      "fault_type": {
+        "selected": "hist_gradient_boosting",
+        "metrics": {
+          "accuracy": 0.9592,
+          "macro_f1": 0.9106
+        },
+        "candidates": {
+          "random_forest": {
+            "accuracy": 0.9568,
+            "macro_f1": 0.908
+          },
+          "hist_gradient_boosting": {
+            "accuracy": 0.9592,
+            "macro_f1": 0.9106
+          }
+        }
+      },
+      "health_score": {
+        "selected": "random_forest",
+        "metrics": {
+          "mae": 3.0491,
+          "r2": 0.9422
+        },
+        "candidates": {
+          "random_forest": {
+            "mae": 3.0491,
+            "r2": 0.9422
+          },
+          "hist_gradient_boosting": {
+            "mae": 3.0984,
+            "r2": 0.9421
+          }
+        }
+      },
+      "rul_hours": {
+        "selected": "random_forest",
+        "metrics": {
+          "mae": 29.6082,
+          "r2": 0.8754
+        },
+        "candidates": {
+          "random_forest": {
+            "mae": 29.6082,
+            "r2": 0.8754
+          },
+          "hist_gradient_boosting": {
+            "mae": 29.7416,
+            "r2": 0.8759
+          }
+        }
+      }
+    },
+    "pump": {
+      "holdout_asset": "PU-03",
+      "train_rows": 9900,
+      "test_rows": 4950,
+      "failure_within_7d": {
+        "selected": "random_forest",
+        "metrics": {
+          "accuracy": 0.9909,
+          "f1": 0.9563,
+          "roc_auc": 0.9994
+        },
+        "candidates": {
+          "random_forest": {
+            "accuracy": 0.9909,
+            "f1": 0.9563,
+            "roc_auc": 0.9994
+          },
+          "hist_gradient_boosting": {
+            "accuracy": 0.9911,
+            "f1": 0.9563,
+            "roc_auc": 0.9992
+          }
+        }
+      },
+      "fault_type": {
+        "selected": "hist_gradient_boosting",
+        "metrics": {
+          "accuracy": 0.9703,
+          "macro_f1": 0.936
+        },
+        "candidates": {
+          "random_forest": {
+            "accuracy": 0.9683,
+            "macro_f1": 0.9322
+          },
+          "hist_gradient_boosting": {
+            "accuracy": 0.9703,
+            "macro_f1": 0.936
+          }
+        }
+      },
+      "health_score": {
+        "selected": "hist_gradient_boosting",
+        "metrics": {
+          "mae": 2.7582,
+          "r2": 0.958
+        },
+        "candidates": {
+          "random_forest": {
+            "mae": 2.7837,
+            "r2": 0.9544
+          },
+          "hist_gradient_boosting": {
+            "mae": 2.7582,
+            "r2": 0.958
+          }
+        }
+      },
+      "rul_hours": {
+        "selected": "hist_gradient_boosting",
+        "metrics": {
+          "mae": 25.5871,
+          "r2": 0.9052
+        },
+        "candidates": {
+          "random_forest": {
+            "mae": 26.311,
+            "r2": 0.8999
+          },
+          "hist_gradient_boosting": {
+            "mae": 25.5871,
+            "r2": 0.9052
+          }
+        }
+      }
+    },
+    "ahu": {
+      "holdout_asset": "AH-03",
+      "train_rows": 9900,
+      "test_rows": 4950,
+      "failure_within_7d": {
+        "selected": "random_forest",
+        "metrics": {
+          "accuracy": 0.9921,
+          "f1": 0.9615,
+          "roc_auc": 0.9993
+        },
+        "candidates": {
+          "random_forest": {
+            "accuracy": 0.9921,
+            "f1": 0.9615,
+            "roc_auc": 0.9993
+          },
+          "hist_gradient_boosting": {
+            "accuracy": 0.9923,
+            "f1": 0.9622,
+            "roc_auc": 0.9993
+          }
+        }
+      },
+      "fault_type": {
+        "selected": "hist_gradient_boosting",
+        "metrics": {
+          "accuracy": 0.9646,
+          "macro_f1": 0.9229
+        },
+        "candidates": {
+          "random_forest": {
+            "accuracy": 0.9614,
+            "macro_f1": 0.916
+          },
+          "hist_gradient_boosting": {
+            "accuracy": 0.9646,
+            "macro_f1": 0.9229
+          }
+        }
+      },
+      "health_score": {
+        "selected": "hist_gradient_boosting",
+        "metrics": {
+          "mae": 2.8466,
+          "r2": 0.9504
+        },
+        "candidates": {
+          "random_forest": {
+            "mae": 3.0614,
+            "r2": 0.9364
+          },
+          "hist_gradient_boosting": {
+            "mae": 2.8466,
+            "r2": 0.9504
+          }
+        }
+      },
+      "rul_hours": {
+        "selected": "hist_gradient_boosting",
+        "metrics": {
+          "mae": 28.0223,
+          "r2": 0.8858
+        },
+        "candidates": {
+          "random_forest": {
+            "mae": 30.355,
+            "r2": 0.8709
+          },
+          "hist_gradient_boosting": {
+            "mae": 28.0223,
+            "r2": 0.8858
+          }
+        }
+      }
+    }
+  }
+}

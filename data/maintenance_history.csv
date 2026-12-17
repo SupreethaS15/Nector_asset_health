@@ -1,0 +1,28 @@
+asset_id,date,type,issue,action
+CH-01,2026-06-24 14:00:00,corrective,condenser_fouling,Cleaned condenser tubes
+CH-01,2026-08-19 22:00:00,corrective,low_condenser_flow,Cleared strainer and restored water flow
+CH-01,2026-10-13 05:00:00,corrective,refrigerant_leak,Repaired leak and recharged refrigerant
+CH-02,2026-06-26 03:00:00,corrective,condenser_fouling,Cleaned condenser tubes
+CH-02,2026-08-21 15:00:00,corrective,low_condenser_flow,Cleared strainer and restored water flow
+CH-02,2026-10-15 19:00:00,corrective,refrigerant_leak,Repaired leak and recharged refrigerant
+CH-03,2026-06-27 05:00:00,corrective,condenser_fouling,Cleaned condenser tubes
+CH-03,2026-08-21 17:00:00,corrective,low_condenser_flow,Cleared strainer and restored water flow
+CH-03,2026-10-16 21:00:00,corrective,refrigerant_leak,Repaired leak and recharged refrigerant
+PU-01,2026-06-25 14:00:00,corrective,seal_leak,Replaced mechanical seal
+PU-01,2026-08-18 22:00:00,corrective,bearing_wear,Replaced bearings
+PU-01,2026-10-13 02:00:00,corrective,cavitation,Cleared suction line and checked impeller
+PU-02,2026-06-25 03:00:00,corrective,seal_leak,Replaced mechanical seal
+PU-02,2026-08-18 14:00:00,corrective,bearing_wear,Replaced bearings
+PU-02,2026-10-12 22:00:00,corrective,cavitation,Cleared suction line and checked impeller
+PU-03,2026-06-25 19:00:00,corrective,seal_leak,Replaced mechanical seal
+PU-03,2026-08-20 03:00:00,corrective,bearing_wear,Replaced bearings
+PU-03,2026-10-14 12:00:00,corrective,cavitation,Cleared suction line and checked impeller
+AH-01,2026-06-24 14:00:00,corrective,fan_bearing_wear,Replaced fan bearings
+AH-01,2026-08-18 12:00:00,corrective,clogged_filter,Replaced air filters
+AH-01,2026-10-15 05:00:00,corrective,cooling_coil_fouling,Cleaned cooling coil
+AH-02,2026-06-25 08:00:00,corrective,cooling_coil_fouling,Cleaned cooling coil
+AH-02,2026-08-20 02:00:00,corrective,clogged_filter,Replaced air filters
+AH-02,2026-10-14 06:00:00,corrective,fan_bearing_wear,Replaced fan bearings
+AH-03,2026-06-24 12:00:00,corrective,clogged_filter,Replaced air filters
+AH-03,2026-08-20 13:00:00,corrective,cooling_coil_fouling,Cleaned cooling coil
+AH-03,2026-10-15 02:00:00,corrective,fan_bearing_wear,Replaced fan bearings
